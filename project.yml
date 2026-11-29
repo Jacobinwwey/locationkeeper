@@ -1,0 +1,36 @@
+name: LocationKeeper
+options:
+  bundleIdPrefix: io.github.jacobinwwey
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+
+targets:
+  LocationKeeper:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.jacobinwwey.locationkeeper
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGNING_ALLOWED: NO
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: LocationKeeper
+        CFBundleShortVersionString: "1.0"
+        UILaunchScreen: {}
+        UIRequiredDeviceCapabilities:
+          - arm64
+        UIBackgroundModes:
+          - location
+        NSLocationWhenInUseUsageDescription: 保持配件定位订阅，使注入的位置在后台与锁屏时不被系统定位覆盖。
+        NSLocationAlwaysAndWhenInUseUsageDescription: 保持配件定位订阅，使注入的位置在后台与锁屏时不被系统定位覆盖。
+        NSLocationAlwaysUsageDescription: 保持配件定位订阅，使注入的位置在后台与锁屏时不被系统定位覆盖。
